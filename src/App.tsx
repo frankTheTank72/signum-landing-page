@@ -13,7 +13,6 @@ import ExchangePage from "./pages/ExchangePage";
 import TokenPage from "./pages/SmartTokenPage";
 import SmartContractsPage from "./pages/SmartContractPage";
 import MessagePage from "./pages/MessagePage";
-import SNAPage from "./pages/SignumSNAPage";
 import SignumSubscriptionsPage from "./pages/SignumSubscriptionsPage";
 import AliasPage from "./pages/SmartAliasPage";
 import HDDMiningPage from "./pages/HDDMiningPage";
