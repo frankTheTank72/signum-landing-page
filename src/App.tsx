@@ -59,7 +59,6 @@ export default function App() {
               <Route path="messages" element={<MessagePage />} />
               <Route path="autopayment" element={<SignumSubscriptionsPage />} />
               <Route path="smartcontracts" element={<SmartContractsPage />} />
-              <Route path="sna" element={<SNAPage />} />
               <Route path="aliases" element={<AliasPage />} />
               <Route
                 path="alias"
