@@ -13,7 +13,6 @@ import ExchangePage from "./pages/ExchangePage";
 import TokenPage from "./pages/SmartTokenPage";
 import SmartContractsPage from "./pages/SmartContractPage";
 import MessagePage from "./pages/MessagePage";
-import SNAPage from "./pages/SignumSNAPage";
 import SignumSubscriptionsPage from "./pages/SignumSubscriptionsPage";
 import AliasPage from "./pages/SmartAliasPage";
 import HDDMiningPage from "./pages/HDDMiningPage";
@@ -59,7 +58,6 @@ export default function App() {
               <Route path="messages" element={<MessagePage />} />
               <Route path="autopayment" element={<SignumSubscriptionsPage />} />
               <Route path="smartcontracts" element={<SmartContractsPage />} />
-              <Route path="sna" element={<SNAPage />} />
               <Route path="aliases" element={<AliasPage />} />
               <Route
                 path="alias"

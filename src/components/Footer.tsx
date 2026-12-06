@@ -81,13 +81,6 @@ const sections: { title: string; links: LinkItem[] }[] = [
     ],
   },
   {
-    title: "Association",
-    links: [
-      { label: "SNA", to: "/sna" },
-      { label: "Donate to SNA", to: "/sna#donation" },
-    ],
-  },
-  {
     title: "Legal",
     links: [
       { label: "About us", to: "/aboutus" },
