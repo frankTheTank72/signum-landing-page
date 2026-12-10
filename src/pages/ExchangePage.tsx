@@ -5,7 +5,6 @@ import { Link } from "react-router-dom";
 
 import Platine from "../assets/img/mining/Platine.svg";
 
-import DexTradeLogo from "../assets/img/exchanges/Dex-Trade.webp";
 import AzbitLogo from "../assets/img/exchanges/AzbitLogo.png";
 import SuperExLogo from "../assets/img/exchanges/SuperExLogo.png";
 
