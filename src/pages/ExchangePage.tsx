@@ -5,7 +5,6 @@ import { Link } from "react-router-dom";
 
 import Platine from "../assets/img/mining/Platine.svg";
 
-import DexTradeLogo from "../assets/img/exchanges/Dex-Trade.webp";
 import AzbitLogo from "../assets/img/exchanges/AzbitLogo.png";
 import SuperExLogo from "../assets/img/exchanges/SuperExLogo.png";
 
@@ -26,15 +25,6 @@ type Exchange = {
 };
 
 const CEXES: Exchange[] = [
-  {
-    name: "Dex-Trade",
-    href: "https://dex-trade.com/refcode/119za6",
-    logo: DexTradeLogo,
-    region: "Global",
-    kyc: false,
-    notes: "Classic CEX interface",
-    status: "active",
-  },
   {
     name: "AZBIT",
     href: "https://azbit.com/?rcode=8W7N5OO",
